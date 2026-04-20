@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>metaimperiya | ANIMATIONS - Motion Design & Kinetic Reality</title>
+    <meta name="description" content="Metaimperiya Animations: Professional motion assets, custom poses, and movement scripts for high-fidelity character animation and cinematic production.">
+    <meta name="keywords" content="metaimperiya, sims 4 animations, custom poses, motion capture assets, character acting, 3d movement, animation scripts, cinematic poses">
+    <meta name="author" content="metaimperiya">
+
+    <style>
+        :root { --motion-green: #00ff66; --bg: #000; --panel: #050505; --border: #111; }
+        body { background: var(--bg); color: #777; font-family: 'Outfit', sans-serif; margin: 0; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
+
+        header { padding: 100px 0; border-bottom: 2px solid var(--motion-green); background: radial-gradient(circle at top right, #001a0a 0%, #000 60%); text-align: left; }
+        h1 { font-size: clamp(35px, 10vw, 120px); margin: 0; color: #fff; text-transform: uppercase; font-weight: 900; letter-spacing: -2px; line-height: 0.9; }
+        .status-light { display: inline-flex; align-items: center; gap: 10px; color: var(--motion-green); font-size: 12px; font-weight: bold; text-transform: uppercase; margin-top: 20px; letter-spacing: 2px; }
+        .status-light::before { content: ""; width: 8px; height: 8px; background: var(--motion-green); border-radius: 50%; box-shadow: 0 0 10px var(--motion-green); }
+
+        .intro { padding: 80px 0; border-bottom: 1px solid var(--border); }
+        .intro h2 { color: #fff; text-transform: uppercase; font-size: 28px; margin-bottom: 25px; }
+        .intro p { font-size: 19px; color: #555; max-width: 900px; }
+
+        .motion-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; padding: 80px 0; }
+        .motion-card { background: var(--panel); border: 1px solid var(--border); padding: 50px; transition: 0.4s cubic-bezier(0.23, 1, 0.32, 1); position: relative; overflow: hidden; }
+        .motion-card:hover { border-color: var(--motion-green); background: #000a05; transform: scale(1.02); }
+        .motion-card h3 { color: #fff; font-size: 20px; margin-top: 0; text-transform: uppercase; border-bottom: 1px solid #1a1a1a; padding-bottom: 20px; }
+        
+        .anim-list { list-style: none; padding: 0; margin-top: 30px; font-size: 14px; color: #444; }
+        .anim-list li { margin-bottom: 12px; padding-left: 25px; position: relative; }
+        .anim-list li::before { content: "►"; position: absolute; left: 0; color: var(--motion-green); font-size: 10px; top: 2px; }
+
+        .seo-footer { background: #030303; padding: 100px 0; border-top: 1px solid var(--border); }
+        .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 60px; }
+        .info-grid h4 { color: var(--motion-green); text-transform: uppercase; margin-bottom: 25px; font-size: 15px; letter-spacing: 2px; }
+        .info-grid p { font-size: 13px; color: #333; text-align: justify; line-height: 1.8; }
+
+        footer { padding: 60px; text-align: center; color: #111; font-size: 10px; text-transform: uppercase; letter-spacing: 12px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>ANIMATIONS</h1>
+            <div class="status-light">KINETIC_ENGINE_RUNNING // FPS: 60</div>
+        </header>
+
+        <section class="intro">
+            <h2>Оживляючи цифрову матерію</h2>
+            <p>
+                Розділ <strong>Animations</strong> — це те, що перетворює статичні 3D-моделі на живих персонажів. У "Метаімперії" ми зібрали величезну базу рухів: від емоційних поз для фотосесій до складних кінематографічних послідовностей для відеопродакшну. Кожна анімація оптимізована для плавності та природності у вашому віртуальному світі.
+            </p>
+        </section>
+
+        <main class="motion-grid">
+            <div class="motion-card">
+                <h3>Social & Lifestyle</h3>
+                <ul class="anim-list">
+                    <li>Анімації спілкування та жестів</li>
+                    <li>Поведінкові паттерни для повсякденного життя</li>
+                    <li>Унікальні хобі-анімації та танці</li>
+                </ul>
+            </div>
+            <div class="motion-card">
+                <h3>Cinematic Poses</h3>
+                <ul class="anim-list">
+                    <li>Статичні пози для професійного рендеру</li>
+                    <li>Модельні пози для Fashion-зйомок</li>
+                    <li>Екшн-пози для динамічних сцен</li>
+                </ul>
+            </div>
+            <div class="motion-card">
+                <h3>Technical Motion</h3>
+                <ul class="anim-list">
+                    <li>Скрипти взаємодії з об'єктами</li>
+                    <li>Спеціальні анімації для дорослого контенту</li>
+                    <li>Корекція ходи та фізики руху</li>
+                </ul>
+            </div>
+        </main>
+    </div>
+
+    <section class="seo-footer">
+        <div class="container">
+            <div class="info-grid">
+                <div class="col">
+                    <h4>Реалізм руху</h4>
+                    <p>Відділ <strong>Animations</strong> фокусується на природній вазі та інерції персонажів. Наші асети дозволяють уникнути "роботизованих" рухів, що критично для створення якісного контенту в YouTube та TikTok під брендом <strong>metaimperiya</strong>.</p>
+                </div>
+                <div class="col">
+                    <h4>Інструмент режисера</h4>
+                    <p>Ми надаємо повний спектр рухів для реалізації будь-якого сценарію. Завдяки інтеграції з нашою базою з 10,000 файлів, ви можете легко комбінувати анімації з різними типами одягу та оточення, створюючи унікальне синтетичне кіно.</p>
+                </div>
+                <div class="col">
+                    <h4>Оптимізація та сумісність</h4>
+                    <p>Всі анімації протестовані на сумісність з Sims 4 та Blender. Ми гарантуємо відсутність візуальних артефактів та ідеальну роботу кісток персонажів, що значно прискорює процес монтажу та рендеру ваших проектів у 2026 році.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        metaimperiya © 2026 | ANIMATION CONTROL UNIT | MOTION IS REALITY
+    </footer>
+
+</body>
+</html>
